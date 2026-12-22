@@ -5,7 +5,7 @@ for now we can just print the directories and files inside the provided folder u
 
 # For the future
 
-- [ ] Add command-line arguments to specify the directory path.
+- [x] Add command-line arguments to specify the directory path.
 - [ ] Improve the tree display with indentation and file/folder icons.
 - [ ] Add options to filter files by extension or name.
 - [ ] Display additional information, such as file size.
